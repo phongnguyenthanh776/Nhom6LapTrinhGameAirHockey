@@ -1,0 +1,110 @@
+{
+  "phong2": {
+    "game_mode": "1vAI",
+    "ai_difficulty": "Hard",
+    "score_left": 0,
+    "score_right": 1,
+    "current_saved_mode": "1vAI",
+    "player1_pos": {
+      "x": 100,
+      "y": 250
+    },
+    "player2_pos": {
+      "x": 900,
+      "y": 250
+    },
+    "ai_player_pos": {
+      "x": 852,
+      "y": 250
+    },
+    "puck_pos": {
+      "x": 250,
+      "y": 250,
+      "vel_x": 0,
+      "vel_y": 0
+    },
+    "serving_player": "left",
+    "waiting_for_serve": true
+  },
+  "Guest": {
+    "game_mode": "1v1",
+    "ai_difficulty": "Medium",
+    "score_left": 0,
+    "score_right": 0,
+    "current_saved_mode": "1v1",
+    "player1_pos": {
+      "x": 236,
+      "y": 250
+    },
+    "player2_pos": {
+      "x": 836,
+      "y": 250
+    },
+    "ai_player_pos": {
+      "x": 900,
+      "y": 250
+    },
+    "puck_pos": {
+      "x": 532.0978936300755,
+      "y": 189.70399357513375,
+      "vel_x": -4.886275962145089,
+      "vel_y": -10.054079274898037
+    },
+    "serving_player": "left",
+    "waiting_for_serve": false
+  },
+  "phong5": {
+    "game_mode": "1vAI",
+    "ai_difficulty": "Medium",
+    "score_left": 0,
+    "score_right": 0,
+    "current_saved_mode": "1vAI",
+    "player1_pos": {
+      "x": 116,
+      "y": 250
+    },
+    "player2_pos": {
+      "x": 900,
+      "y": 250
+    },
+    "ai_player_pos": {
+      "x": 852,
+      "y": 250
+    },
+    "puck_pos": {
+      "x": 250,
+      "y": 250,
+      "vel_x": 0,
+      "vel_y": 0
+    },
+    "serving_player": "left",
+    "waiting_for_serve": true
+  },
+  "phong": {
+    "game_mode": "1v1",
+    "ai_difficulty": "Hard",
+    "score_left": 2,
+    "score_right": 0,
+    "current_saved_mode": "1v1",
+    "player1_pos": {
+      "x": 100,
+      "y": 250
+    },
+    "player2_pos": {
+      "x": 900,
+      "y": 250
+    },
+    "ai_player_pos": {
+      "x": 900,
+      "y": 250
+    },
+    "puck_pos": {
+      "x": 750,
+      "y": 250,
+      "vel_x": 0,
+      "vel_y": 0
+    },
+    "serving_player": "right",
+    "waiting_for_serve": true
+  }
+}

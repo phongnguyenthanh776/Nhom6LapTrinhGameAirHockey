@@ -1,0 +1,113 @@
+{
+  "Guest": {
+    "matches": 0,
+    "equipped": {
+      "skin": "shadow",
+      "effect": "trail_rainbow"
+    },
+    "wins": 50,
+    "coins": 985,
+    "unlocked_items": [
+      "classic",
+      "none",
+      "crimson",
+      "neon",
+      "shadow",
+      "gold",
+      "emerald",
+      "trail_rainbow",
+      "trail_ice",
+      "sparkle",
+      "hit_thunder"
+    ]
+  },
+  "phong": {
+    "matches": 1002,
+    "wins": 779,
+    "coins": 9749,
+    "unlocked_items": [
+      "classic",
+      "none",
+      "sparkle",
+      "trail_rainbow",
+      "shadow",
+      "emerald",
+      "crimson",
+      "neon",
+      "gold",
+      "trail_ice",
+      "hit_thunder"
+    ],
+    "equipped": {
+      "skin": "shadow",
+      "effect": "trail_rainbow"
+    }
+  },
+  "phong1": {
+    "matches": 1,
+    "wins": 1,
+    "coins": 2,
+    "unlocked_items": [
+      "classic",
+      "none"
+    ],
+    "equipped": {
+      "skin": "classic",
+      "effect": "none"
+    }
+  },
+  "phong2": {
+    "matches": 0,
+    "wins": 0,
+    "coins": 0,
+    "unlocked_items": [
+      "classic",
+      "none"
+    ],
+    "equipped": {
+      "skin": "classic",
+      "effect": "none"
+    }
+  },
+  "phong3": {
+    "matches": 0,
+    "wins": 0,
+    "coins": 0,
+    "unlocked_items": [
+      "classic",
+      "none"
+    ],
+    "equipped": {
+      "skin": "classic",
+      "effect": "none"
+    }
+  },
+  "phong4": {
+    "matches": 0,
+    "wins": 0,
+    "coins": 954,
+    "unlocked_items": [
+      "classic",
+      "none",
+      "shadow",
+      "trail_rainbow"
+    ],
+    "equipped": {
+      "skin": "shadow",
+      "effect": "trail_rainbow"
+    }
+  },
+  "phong5": {
+    "matches": 0,
+    "wins": 0,
+    "coins": 0,
+    "unlocked_items": [
+      "classic",
+      "none"
+    ],
+    "equipped": {
+      "skin": "classic",
+      "effect": "none"
+    }
+  }
+}
